@@ -523,7 +523,7 @@ export default function Home() {
           <div className="lg:col-span-7 space-y-5 text-center lg:text-left flex flex-col items-center lg:items-start">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-zinc-200/60 border border-zinc-300/80 text-xs font-medium text-zinc-700">
               <span className="w-2 h-2 rounded-full bg-emerald-500"></span>
-              Open to Work
+              IT Staff at RSUD Mohammad Natsir
             </div>
 
             <div className="space-y-1 w-full">
